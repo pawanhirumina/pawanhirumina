@@ -1,5 +1,7 @@
 # Pawan Hirumina
 
+![](https://hit.yhype.me/github/profile?account_id=192177272)
+
 Developer building fast, modern solutions. Exploring new technologies.
 
 [Portfolio](https://pawanhirumina.dev) ·
