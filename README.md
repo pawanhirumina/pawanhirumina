@@ -1,6 +1,6 @@
 # Pawan Hirumina
 
-Developer building fast, modern solutions. Exploring new technologies.
+Developer | Exploring Software, Web Technologies & Open Source
 
 [Portfolio](https://pawanhirumina.dev) · [GitHub](https://github.com/pawanhirumina) · [Instagram](https://www.instagram.com/pawan.hirumina/)
 
