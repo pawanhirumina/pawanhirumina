@@ -10,5 +10,3 @@
 ## Elsewhere
 
 - Instagram: [@pawan.hirumina](https://instagram.com/pawan.hirumina)
-- Threads: [@pawan.hirumina](https://www.threads.com/pawanhirumina)
-- Dev.to: [@pawanhirumina](https://dev.to/pawanhirumina)
