@@ -7,6 +7,14 @@
 - **[dropnshare](https://github.com/pawanhirumina/dropnshare)** - Filesharing website using Next.js, TailwindCSS and Supabase.
 - **[esp32-totp-authenticator](https://github.com/pawanhirumina/esp32-totp-authenticator)** - ESP32-C3 as an air-gapped TOTP vault, store secrets in flash, sync time via USB.
 
+
+## Stack
+
+- NextJs: [NextJs](https://nextjs.org/)
+- Astro: [Astro](https://astro.build)
+- TailwindCSS: [TailwindCSS](https://tailwindcss.com/)
+- Supabase: [Supabase](https://supabase.com/)
+
 ## Elsewhere
 
 - Instagram: [@pawan.hirumina](https://instagram.com/pawan.hirumina)
